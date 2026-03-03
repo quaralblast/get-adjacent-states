@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+
+# Python virtual environment
+venv/
+__pycache__/
+.env
